@@ -1,0 +1,39 @@
+season,week,team,opponent,home,points_for,points_against,result
+2022,1,Houston,UTSA,1,37,35,1
+2022,2,Houston,Texas Tech,0,30,33,0
+2022,3,Houston,Kansas,1,30,48,0
+2022,4,Houston,Rice,0,34,27,1
+2022,5,Houston,Tulane,1,24,27,0
+2022,6,Houston,Memphis,0,33,32,1
+2022,7,Houston,Navy,1,38,20,1
+2022,8,Houston,SMU,0,63,77,0
+2022,9,Houston,Temple,1,43,36,1
+2022,10,Houston,South Florida,0,42,27,1
+2022,11,Houston,East Carolina,1,42,3,1
+2022,12,Houston,Tulsa,0,24,27,0
+
+2023,1,Houston,UTSA,1,17,14,1
+2023,2,Houston,Rice,0,41,43,0
+2023,3,Houston,TCU,1,13,36,0
+2023,4,Houston,Sam Houston,1,38,7,1
+2023,5,Houston,Texas Tech,0,28,49,0
+2023,6,Houston,West Virginia,1,41,39,1
+2023,7,Houston,Texas,0,24,31,0
+2023,8,Houston,Kansas State,1,0,41,0
+2023,9,Houston,Baylor,0,25,24,1
+2023,10,Houston,Cincinnati,1,30,10,1
+2023,11,Houston,UCF,0,7,27,0
+2023,12,Houston,Oklahoma State,1,30,43,0
+
+2024,1,Houston,UNLV,1,7,27,0
+2024,2,Houston,Oklahoma,0,12,16,0
+2024,3,Houston,Rice,1,33,7,1
+2024,4,Houston,Cincinnati,0,0,34,0
+2024,5,Houston,Iowa State,1,0,20,0
+2024,6,Houston,TCU,0,30,19,1
+2024,7,Houston,Kansas,0,14,42,0
+2024,8,Houston,Utah,1,17,14,1
+2024,9,Houston,Kansas State,1,24,19,1
+2024,10,Houston,Arizona,0,3,27,0
+2024,11,Houston,Baylor,1,10,20,0
+2024,12,Houston,BYU,0,18,30,0

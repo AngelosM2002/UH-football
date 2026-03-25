@@ -1,0 +1,7 @@
+season,week,team,opponent,home,known_result,known_diff,market_edge
+2025,1,Houston,SFA,1,1,27,0.9
+2025,2,Houston,Rice,1,1,26,0.8
+2025,3,Houston,Colorado,1,1,16,0.7
+2025,4,Houston,Oregon State,1,,,0.6
+2025,5,Houston,Texas Tech,0,,,0.10
+2025,6,Houston,Oklahoma State,1,,,
